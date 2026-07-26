@@ -1,0 +1,38 @@
+{
+  "entities": {
+    "users": {
+      "title": "users",
+      "description": "User profiles",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid"]
+    },
+    "journalEntries": {
+      "title": "journalEntries",
+      "description": "User journal entries",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "category": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "mood": { "type": "string" },
+        "overthinkingLevel": { "type": "number" },
+        "uncontrollableThoughts": { "type": "string" },
+        "controllableActions": { "type": "string" },
+        "dateDisplay": { "type": "string" },
+        "cuteSticker": { "type": "string" },
+        "spiritualReflections": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId"]
+    }
+  }
+}

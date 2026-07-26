@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  .font-arabic {
+    font-family: 'Amiri', serif;
+  }
+
+  .font-serif-title {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-cute {
+    font-family: 'Quicksand', sans-serif;
+  }
+}
+
+/* Custom aesthetic scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5EBE0;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D5B9B2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B08968;
+}
+
+/* Soft pulse keyframes for breathing exercise */
+@keyframes breatheIn {
+  0% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.35); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.8; }
+}
+
+.animate-breathe {
+  animation: breatheIn 8s ease-in-out infinite;
+}
+
+/* Custom Theme Overrides */
+html[data-theme="sage"] body {
+  background-color: #F3F7F4 !important;
+  color: #2D4A3E;
+}
+html[data-theme="sage"] .bg-\[\#FAF6F0\] {
+  background-color: #F3F7F4 !important;
+}
+html[data-theme="sage"] .bg-\[\#F4EDE4\] {
+  background-color: #E3EDE7 !important;
+}
+html[data-theme="sage"] .bg-\[\#FFF9F0\] {
+  background-color: #EBF4EE !important;
+}
+html[data-theme="sage"] .bg-\[\#FDF6E3\] {
+  background-color: #EFF7F2 !important;
+}
+html[data-theme="sage"] .bg-\[\#4B3621\] {
+  background-color: #2D4A3E !important;
+}
+html[data-theme="sage"] .text-\[\#4B3621\] {
+  color: #2D4A3E !important;
+}
+html[data-theme="sage"] .text-\[\#D4A373\] {
+  color: #3A6B56 !important;
+}
+html[data-theme="sage"] .bg-\[\#D4A373\] {
+  background-color: #588157 !important;
+}
+html[data-theme="sage"] .text-\[\#7D5A50\] {
+  color: #4A6B5D !important;
+}
+html[data-theme="sage"] .border-\[\#E6D5B8\] {
+  border-color: #C0D4C7 !important;
+}
+html[data-theme="sage"] .border-\[\#D4A373\] {
+  border-color: #588157 !important;
+}
+
+/* Lavender Theme */
+html[data-theme="lavender"] body {
+  background-color: #F6F2F8 !important;
+  color: #382245;
+}
+html[data-theme="lavender"] .bg-\[\#FAF6F0\] {
+  background-color: #F6F2F8 !important;
+}
+html[data-theme="lavender"] .bg-\[\#F4EDE4\] {
+  background-color: #EAE3F0 !important;
+}
+html[data-theme="lavender"] .bg-\[\#FFF9F0\] {
+  background-color: #F0EBF5 !important;
+}
+html[data-theme="lavender"] .bg-\[\#4B3621\] {
+  background-color: #382245 !important;
+}
+html[data-theme="lavender"] .text-\[\#4B3621\] {
+  color: #382245 !important;
+}
+html[data-theme="lavender"] .text-\[\#D4A373\] {
+  color: #8E729B !important;
+}
+html[data-theme="lavender"] .border-\[\#E6D5B8\] {
+  border-color: #D4C3DF !important;
+}
+html[data-theme="lavender"] .border-\[\#D4A373\] {
+  border-color: #8E729B !important;
+}
+
+/* Ocean Theme */
+html[data-theme="ocean"] body {
+  background-color: #F0F6F8 !important;
+  color: #1A3344;
+}
+html[data-theme="ocean"] .bg-\[\#FAF6F0\] {
+  background-color: #F0F6F8 !important;
+}
+html[data-theme="ocean"] .bg-\[\#F4EDE4\] {
+  background-color: #DCEDF5 !important;
+}
+html[data-theme="ocean"] .bg-\[\#FFF9F0\] {
+  background-color: #E5F1F5 !important;
+}
+html[data-theme="ocean"] .bg-\[\#4B3621\] {
+  background-color: #1A3344 !important;
+}
+html[data-theme="ocean"] .text-\[\#4B3621\] {
+  color: #1A3344 !important;
+}
+html[data-theme="ocean"] .text-\[\#D4A373\] {
+  color: #4A7C96 !important;
+}
+html[data-theme="ocean"] .border-\[\#E6D5B8\] {
+  border-color: #B9D5E3 !important;
+}
+html[data-theme="ocean"] .border-\[\#D4A373\] {
+  border-color: #4A7C96 !important;
+}
+

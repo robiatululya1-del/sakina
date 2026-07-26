@@ -1,0 +1,10 @@
+{
+  "name": "Sakinaa Space - Ruang Hangat Jurnal Islami Penenang Overthinking & Anxiety",
+  "description": "Aplikasi jurnal Islami estetik bertema cokelat hangat untuk melepaskan overthinking, kecemasan (anxiety), dan merawat kesehatan mental secara emosional & spiritual.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
